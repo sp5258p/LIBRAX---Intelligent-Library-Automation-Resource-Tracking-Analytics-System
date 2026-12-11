@@ -1,0 +1,6 @@
+{
+  "name": "LibraX - Digital Library Management System",
+  "description": "LibraX Digital Library Management System backed by MongoDB Atlas for permanent persistence of users, books, borrowings, favorites, wishlist, reading history, streaks, fines, and notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
